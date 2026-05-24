@@ -1,0 +1,343 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Gayageum Master - Gugak Artisanal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Noto+Serif:wght@500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-on-surface": "#f3f1ec",
+                    "surface-container": "#f0eee9",
+                    "gold-wash": "#faf6ee",
+                    "on-secondary-container": "#1b704e",
+                    "primary-fixed-dim": "#7cd9a5",
+                    "on-primary-fixed-variant": "#005232",
+                    "secondary-container": "#a0f1c5",
+                    "white": "#ffffff",
+                    "on-tertiary-fixed": "#04201a",
+                    "background": "#fbf9f4",
+                    "on-tertiary-container": "#ccebe0",
+                    "on-primary-fixed": "#002112",
+                    "surface-bright": "#fbf9f4",
+                    "on-surface": "#1b1c19",
+                    "inverse-primary": "#7cd9a5",
+                    "primary-container": "#00754a",
+                    "surface-dim": "#dcdad5",
+                    "inverse-surface": "#30312e",
+                    "secondary": "#146b4a",
+                    "surface-container-low": "#f5f3ee",
+                    "on-background": "#1b1c19",
+                    "on-tertiary-fixed-variant": "#314c44",
+                    "on-error": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "tertiary-container": "#4f6b63",
+                    "outline": "#6e7a71",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-fixed": "#97f6c0",
+                    "text-secondary": "rgba(0,0,0,0.58)",
+                    "on-error-container": "#93000a",
+                    "text-primary": "rgba(0,0,0,0.87)",
+                    "tertiary-fixed": "#cbe9df",
+                    "uplift": "#2b5148",
+                    "on-surface-variant": "#3f4942",
+                    "primary": "#005a38",
+                    "outline-variant": "#bec9bf",
+                    "tertiary": "#38534b",
+                    "surface-tint": "#006c44",
+                    "on-primary-container": "#99f8c2",
+                    "on-primary": "#ffffff",
+                    "on-secondary-fixed": "#002113",
+                    "gold-ceremony": "#cba258",
+                    "error-container": "#ffdad6",
+                    "secondary-fixed": "#a2f3c8",
+                    "secondary-fixed-dim": "#87d7ad",
+                    "error": "#ba1a1a",
+                    "surface": "#fbf9f4",
+                    "surface-container-high": "#eae8e3",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-fixed-variant": "#005235",
+                    "ceramic": "#edebe9",
+                    "tertiary-fixed-dim": "#afcdc3",
+                    "surface-variant": "#e4e2dd",
+                    "surface-container-highest": "#e4e2dd"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "unit": "4px",
+                    "gutter-desktop": "40px",
+                    "gutter-mobile": "16px",
+                    "space-2": "8px",
+                    "gutter-tablet": "24px",
+                    "space-6": "40px",
+                    "space-9": "64px",
+                    "space-3": "16px",
+                    "space-1": "4px",
+                    "space-4": "24px"
+            },
+            "fontFamily": {
+                    "body-lg": ["manrope"],
+                    "display-lg": ["notoSerif"],
+                    "headline-lg-mobile": ["notoSerif"],
+                    "label-md": ["manrope"],
+                    "headline-h2": ["notoSerif"],
+                    "label-sm": ["manrope"],
+                    "headline-h1": ["notoSerif"],
+                    "body-md": ["manrope"]
+            },
+            "fontSize": {
+                    "body-lg": ["19px", {"lineHeight": "1.75", "fontWeight": "400"}],
+                    "display-lg": ["50px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "label-md": ["14px", {"lineHeight": "1.5", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "headline-h2": ["24px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                    "label-sm": ["13px", {"lineHeight": "1.5", "fontWeight": "500"}],
+                    "headline-h1": ["36px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-ring {
+            box-shadow: 0 0 0 2px white, 0 0 0 4px #00754a;
+        }
+        .header-gradient {
+            background: linear-gradient(180deg, #1e3a34 0%, #2b5148 100%);
+        }
+        .nutrition-row:last-child {
+            border-bottom: 2px solid black;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-secondary-container">
+<!-- TopNavBar -->
+<header class="fixed top-0 left-0 w-full z-50 bg-background/95 backdrop-blur-sm">
+<div class="max-w-[1280px] mx-auto flex justify-between items-center px-gutter-desktop py-space-4">
+<div class="flex items-center gap-space-9">
+<a class="font-display-lg text-display-lg text-primary tracking-tight" href="#">Gugak Artisanal</a>
+<nav class="hidden md:flex gap-space-6 items-center">
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-label-md text-label-md" href="#">Libraries</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200 font-label-md text-label-md" href="#">Bundles</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200 font-label-md text-label-md" href="#">Free Samples</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200 font-label-md text-label-md" href="#">Support</a>
+</nav>
+</div>
+<div class="flex items-center gap-space-4">
+<button class="p-2 hover:bg-surface-container-low rounded-full transition-colors active:scale-95">
+<span class="material-symbols-outlined text-primary">search</span>
+</button>
+<button class="p-2 hover:bg-surface-container-low rounded-full transition-colors active:scale-95">
+<span class="material-symbols-outlined text-primary">account_circle</span>
+</button>
+<button class="bg-primary text-on-primary px-space-4 py-2 rounded-full flex items-center gap-2 font-label-md text-label-md active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[20px]">shopping_cart</span>
+                    Cart
+                </button>
+</div>
+</div>
+</header>
+<main class="pt-[80px]">
+<!-- Product Header Section -->
+<section class="header-gradient text-white">
+<div class="max-w-[1280px] mx-auto px-gutter-desktop pt-space-9 pb-12">
+<!-- Breadcrumbs -->
+<nav class="flex items-center gap-2 mb-space-4 opacity-80 font-label-sm text-label-sm">
+<a class="hover:underline" href="#">Libraries</a>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<a class="hover:underline" href="#">String Instruments</a>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="font-bold">Gayageum Master</span>
+</nav>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-9 items-end">
+<div>
+<h1 class="font-headline-h1 text-headline-h1 mb-2">Gayageum Master</h1>
+<p class="text-body-lg font-body-lg opacity-90 max-w-xl">
+                            A meticulously sampled 12-string zither, capturing the resonant soul of Korean traditional music through artisan-grade recording.
+                        </p>
+</div>
+<div class="flex flex-col md:items-end gap-space-4">
+<div class="flex items-center gap-4">
+<span class="text-display-lg font-display-lg">$149.00</span>
+</div>
+<button class="w-full md:w-[240px] h-[50px] bg-primary-fixed text-on-primary-fixed rounded-full font-bold text-lg hover:bg-white transition-all active:scale-95 flex items-center justify-center gap-2 shadow-lg">
+                            Add to Order
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Reward & Specs Band -->
+<section class="bg-surface-container-low border-b border-ceramic">
+<div class="max-w-[1280px] mx-auto px-gutter-desktop py-space-4 flex flex-wrap items-center justify-between gap-space-4">
+<div class="flex items-center gap-space-4">
+<div class="border-[1.5px] border-gold-ceremony rounded-full px-4 py-1.5 flex items-center gap-2 bg-white/50">
+<span class="material-symbols-outlined text-gold-ceremony" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-label-md text-gold-ceremony font-bold">150 Premium Stars</span>
+</div>
+<div class="h-6 w-[1px] bg-outline-variant hidden sm:block"></div>
+<div class="flex items-center gap-6 text-on-surface-variant font-label-md text-label-md">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[18px]">folder_zip</span> 8.4 GB</span>
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[18px]">audio_file</span> Kontakt 6+</span>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-primary font-bold hover:underline font-label-md text-label-md flex items-center gap-1">
+<span class="material-symbols-outlined text-[20px]">play_circle</span>
+                        Listen to Demos
+                    </button>
+</div>
+</div>
+</section>
+<!-- Product Main Details -->
+<section class="max-w-[1280px] mx-auto px-gutter-desktop py-space-9">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+<!-- Left Column: Image & Details -->
+<div class="lg:col-span-7 space-y-space-9">
+<div class="rounded-xl overflow-hidden bg-white shadow-[0_1px_1px_rgba(0,0,0,0.12)]">
+<img alt="Gayageum Instrument" class="w-full h-[500px] object-cover" data-alt="A high-fidelity close-up photograph of a traditional Korean 12-string Gayageum zither. The instrument features rich dark wood and intricate silken strings, resting on a textured cream-colored Hanji paper background. The lighting is soft and warm, highlighting the organic wood grain and the artisanal craftsmanship. The overall mood is serene and sophisticated, reflecting a premium digital library aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5JNfHsnKKA1ufzIXG7bQpiLLeyjDpxsuhrIuypTB8lzpKLU7wOzCw4soJyyW8zI7mvFuyws7Mj5TxgEMlJw_PV32zvXp70BB6sannvL-_abwzXvWoyLq5Jg79UBghLVnekChjZUHRhhMa7i7MPCGYqWVdc4IaGgZQoNynjK-tFV1JxkpnHi_MAsl7nuY664UqfrDxYiIHqE7CeD1DSlhbkM_iG1oQ-sI0IcqPRqpyqV8EFDhiQ8z64oKQEAg35Z9uoxOsUYZ2t3e4">
+</div>
+<div>
+<h2 class="font-headline-h2 text-headline-h2 mb-space-4">The Artisan's Choice!!</h2>
+<div class="prose prose-stone max-w-none text-on-surface-variant leading-relaxed">
+<p class="mb-4">Recorded at the historic Seoul National Gugak Center, the Gayageum Master library brings unprecedented detail to your compositions. Every string was captured with four microphone positions, preserving the delicate "Nong-ok" (vibrato) and the percussive snap of the traditional "Da-seuraem" technique.</p>
+<p class="">Featuring 24-bit/96kHz resolution, this library includes a custom-built scripted interface that mimics the physical behavior of the instrument, allowing for authentic pitch bends and fluid ornamentation that are virtually indistinguishable from a live performance.</p>
+</div>
+</div>
+</div>
+<!-- Right Column: Configurators & Stats -->
+<div class="lg:col-span-5 space-y-space-6">
+<!-- Articulations Selector (Starbucks Inspired) -->
+<div class="bg-white p-space-6 rounded-xl shadow-[0_1px_1px_rgba(0,0,0,0.12)]">
+<h3 class="font-label-md text-label-md mb-space-4 text-on-surface-variant uppercase tracking-wider">Select Articulation</h3>
+<div class="grid grid-cols-4 gap-4">
+<button class="flex flex-col items-center gap-2 group transition-all" onclick="selectArticulation(this)">
+<div class="w-16 h-16 rounded-full border-[1.5px] border-ceramic flex items-center justify-center group-hover:border-primary active-ring bg-primary text-white">
+<span class="material-symbols-outlined text-[28px]">graphic_eq</span>
+</div>
+<span class="text-[12px] font-bold">Sustain</span>
+</button>
+<button class="flex flex-col items-center gap-2 group transition-all" onclick="selectArticulation(this)">
+<div class="w-14 h-14 mt-1 rounded-full border-[1.5px] border-ceramic flex items-center justify-center group-hover:border-primary">
+<span class="material-symbols-outlined text-[24px]">vibration</span>
+</div>
+<span class="text-[12px] font-medium text-on-surface-variant">Vibrato</span>
+</button>
+<button class="flex flex-col items-center gap-2 group transition-all" onclick="selectArticulation(this)">
+<div class="w-12 h-12 mt-2 rounded-full border-[1.5px] border-ceramic flex items-center justify-center group-hover:border-primary">
+<span class="material-symbols-outlined text-[20px]">music_note</span>
+</div>
+<span class="text-[12px] font-medium text-on-surface-variant">Pizzicato</span>
+</button>
+<button class="flex flex-col items-center gap-2 group transition-all" onclick="selectArticulation(this)">
+<div class="w-10 h-10 mt-3 rounded-full border-[1.5px] border-ceramic flex items-center justify-center group-hover:border-primary">
+<span class="material-symbols-outlined text-[18px]">strikethrough_s</span>
+</div>
+<span class="text-[12px] font-medium text-on-surface-variant">Staccato</span>
+</button>
+</div>
+</div>
+<!-- Customization Rows -->
+<div class="space-y-space-4">
+<div class="bg-white border border-ceramic rounded-lg p-space-4 flex items-center justify-between group hover:border-primary transition-colors cursor-pointer">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">surround_sound</span>
+<span class="font-label-md text-label-md">Room Reverb</span>
+</div>
+<span class="text-on-surface-variant font-medium text-sm">Large Hall +</span>
+</div>
+<div class="bg-white border border-ceramic rounded-lg p-space-4 flex items-center justify-between group hover:border-primary transition-colors cursor-pointer">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">mic_external_on</span>
+<span class="font-label-md text-label-md">Microphone Placement</span>
+</div>
+<span class="text-on-surface-variant font-medium text-sm">Ribbon Close +</span>
+</div>
+</div>
+<!-- Technical Specifications (Nutrition Table Style) -->
+<div class="bg-white border-[2.5px] border-black p-space-4">
+<h3 class="font-black text-2xl uppercase border-b-2 border-black pb-1">Technical Specs</h3>
+<div class="text-sm font-bold border-b-4 border-black py-1">Serving Size: 1 Digital License</div>
+<div class="space-y-0.5 mt-2">
+<div class="flex justify-between border-b border-black py-1 nutrition-row">
+<span class="font-bold">Total Samples</span>
+<span class="">12,450</span>
+</div>
+<div class="flex justify-between border-b border-black py-1 nutrition-row">
+<span class="font-bold">Articulations</span>
+<span class="">14 Sets</span>
+</div>
+<div class="flex justify-between border-b border-black py-1 nutrition-row">
+<span class="font-bold">Velocity Layers</span>
+<span class="">8 Layers</span>
+</div>
+<div class="flex justify-between border-b border-black py-1 nutrition-row">
+<span class="font-bold">Round Robins</span>
+<span class="">Up to 6x</span>
+</div>
+<div class="flex justify-between border-b-4 border-black py-2">
+<span class="font-black text-lg">System Compatibility</span>
+<span class="font-black text-lg">99%</span>
+</div>
+<p class="text-[10px] mt-2 italic leading-tight">
+                                * Percent Daily Compatibility based on a 2024 production workflow. Your production values may be higher or lower depending on your creative needs.
+                            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Floating Action Button -->
+<button class="fixed bottom-space-6 right-space-6 w-[60px] h-[60px] bg-white rounded-full flex items-center justify-center shadow-[0_8px_12px_rgba(0,0,0,0.15)] hover:scale-110 active:scale-95 transition-all text-primary z-50">
+<span class="material-symbols-outlined text-[32px]">headphones</span>
+</button>
+<!-- Footer -->
+<footer class="bg-uplift text-gold-wash w-full py-space-9 px-gutter-desktop flex flex-col items-center gap-space-6 mt-space-9">
+<div class="font-display-lg text-display-lg text-gold-ceremony">Gugak Artisanal</div>
+<div class="flex gap-space-6">
+<a class="font-label-sm text-label-sm opacity-80 hover:text-gold-ceremony transition-colors" href="#">Privacy Policy</a>
+<a class="font-label-sm text-label-sm opacity-80 hover:text-gold-ceremony transition-colors" href="#">Terms of Service</a>
+<a class="font-label-sm text-label-sm opacity-80 hover:text-gold-ceremony transition-colors" href="#">Affiliate Program</a>
+<a class="font-label-sm text-label-sm opacity-80 hover:text-gold-ceremony transition-colors" href="#">Contact Us</a>
+</div>
+<div class="font-body-md text-body-md opacity-60">© 2024 Gugak Artisanal. Crafted with heritage.</div>
+</footer>
+<script>
+        function selectArticulation(btn) {
+            // Reset all
+            const btns = document.querySelectorAll('button[onclick="selectArticulation(this)"]');
+            btns.forEach(b => {
+                const iconDiv = b.querySelector('div');
+                const label = b.querySelector('span:not(.material-symbols-outlined)');
+                iconDiv.classList.remove('bg-primary', 'text-white', 'active-ring');
+                iconDiv.classList.add('border-ceramic');
+                label.classList.remove('font-bold');
+                label.classList.add('font-medium', 'text-on-surface-variant');
+            });
+
+            // Activate clicked
+            const iconDiv = btn.querySelector('div');
+            const label = btn.querySelector('span:not(.material-symbols-outlined)');
+            iconDiv.classList.add('bg-primary', 'text-white', 'active-ring');
+            iconDiv.classList.remove('border-ceramic');
+            label.classList.add('font-bold');
+            label.classList.remove('font-medium', 'text-on-surface-variant');
+        }
+    </script>
+
+
+</body></html>

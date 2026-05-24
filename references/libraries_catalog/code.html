@@ -1,0 +1,336 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Noto+Serif:wght@500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "inverse-on-surface": "#f3f1ec",
+            "surface-container": "#f0eee9",
+            "gold-wash": "#faf6ee",
+            "on-secondary-container": "#1b704e",
+            "primary-fixed-dim": "#7cd9a5",
+            "on-primary-fixed-variant": "#005232",
+            "secondary-container": "#a0f1c5",
+            "white": "#ffffff",
+            "on-tertiary-fixed": "#04201a",
+            "background": "#fbf9f4",
+            "on-tertiary-container": "#ccebe0",
+            "on-primary-fixed": "#002112",
+            "surface-bright": "#fbf9f4",
+            "on-surface": "#1b1c19",
+            "inverse-primary": "#7cd9a5",
+            "primary-container": "#00754a",
+            "surface-dim": "#dcdad5",
+            "inverse-surface": "#30312e",
+            "secondary": "#146b4a",
+            "surface-container-low": "#f5f3ee",
+            "on-background": "#1b1c19",
+            "on-tertiary-fixed-variant": "#314c44",
+            "on-error": "#ffffff",
+            "on-secondary": "#ffffff",
+            "tertiary-container": "#4f6b63",
+            "outline": "#6e7a71",
+            "surface-container-lowest": "#ffffff",
+            "primary-fixed": "#97f6c0",
+            "text-secondary": "rgba(0,0,0,0.58)",
+            "on-error-container": "#93000a",
+            "text-primary": "rgba(0,0,0,0.87)",
+            "tertiary-fixed": "#cbe9df",
+            "uplift": "#2b5148",
+            "on-surface-variant": "#3f4942",
+            "primary": "#005a38",
+            "outline-variant": "#bec9bf",
+            "tertiary": "#38534b",
+            "surface-tint": "#006c44",
+            "on-primary-container": "#99f8c2",
+            "on-primary": "#ffffff",
+            "on-secondary-fixed": "#002113",
+            "gold-ceremony": "#cba258",
+            "error-container": "#ffdad6",
+            "secondary-fixed": "#a2f3c8",
+            "secondary-fixed-dim": "#87d7ad",
+            "error": "#ba1a1a",
+            "surface": "#fbf9f4",
+            "surface-container-high": "#eae8e3",
+            "on-tertiary": "#ffffff",
+            "on-secondary-fixed-variant": "#005235",
+            "ceramic": "#edebe9",
+            "tertiary-fixed-dim": "#afcdc3",
+            "surface-variant": "#e4e2dd",
+            "surface-container-highest": "#e4e2dd"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "unit": "4px",
+            "gutter-desktop": "40px",
+            "gutter-mobile": "16px",
+            "space-2": "8px",
+            "gutter-tablet": "24px",
+            "space-6": "40px",
+            "space-9": "64px",
+            "space-3": "16px",
+            "space-1": "4px",
+            "space-4": "24px"
+          },
+          "fontFamily": {
+            "body-lg": ["Manrope"],
+            "display-lg": ["Noto Serif"],
+            "headline-lg-mobile": ["Noto Serif"],
+            "label-md": ["Manrope"],
+            "headline-h2": ["Noto Serif"],
+            "label-sm": ["Manrope"],
+            "headline-h1": ["Noto Serif"],
+            "body-md": ["Manrope"]
+          },
+          "fontSize": {
+            "body-lg": ["19px", {"lineHeight": "1.75", "fontWeight": "400"}],
+            "display-lg": ["50px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+            "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+            "label-md": ["14px", {"lineHeight": "1.5", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+            "headline-h2": ["24px", {"lineHeight": "1.3", "fontWeight": "500"}],
+            "label-sm": ["13px", {"lineHeight": "1.5", "fontWeight": "500"}],
+            "headline-h1": ["36px", {"lineHeight": "1.2", "fontWeight": "600"}],
+            "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    body { background-color: #f2f0eb; }
+    .glass-effect { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(10px); }
+    .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    .whisper-shadow { box-shadow: 0 1px 1px rgba(0,0,0,0.12); }
+    .floating-shadow { box-shadow: 0 4px 6px rgba(0,0,0,0.1), 0 8px 12px rgba(0,0,0,0.08); }
+    .transition-custom { transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+  </style>
+</head>
+<body class="font-body-md text-on-surface">
+<!-- TopNavBar -->
+<header class="fixed top-0 left-0 w-full z-50 bg-background dark:bg-background">
+<div class="max-w-[1280px] mx-auto flex justify-between items-center px-gutter-desktop py-space-4">
+<div class="flex items-center gap-space-2">
+<svg fill="none" height="32" viewBox="0 0 32 32" width="32" xmlns="http://www.w3.org/2000/svg">
+<path d="M16 4C9.37 4 4 9.37 4 16C4 22.63 9.37 28 16 28C22.63 28 28 22.63 28 16" stroke="#005a38" stroke-linecap="round" stroke-width="2"></path>
+<path d="M12 12C12 12 14 8 16 8C18 8 20 12 20 12" stroke="#005a38" stroke-linecap="round" stroke-width="2"></path>
+<path d="M8 16H24" stroke="#005a38" stroke-dasharray="2 4" stroke-width="1.5"></path>
+</svg>
+<span class="font-display-lg text-[24px] leading-tight text-primary dark:text-primary-fixed-dim tracking-tight">Gugak Artisanal</span>
+</div>
+<nav class="hidden md:flex gap-space-6">
+<a class="text-primary font-bold border-b-2 border-primary pb-1 hover:text-primary transition-colors duration-200" href="#">Libraries</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200" href="#">Bundles</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200" href="#">Free Samples</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200" href="#">Support</a>
+</nav>
+<div class="flex items-center gap-space-4">
+<button class="material-symbols-outlined text-primary hover:scale-95 transition-transform" data-icon="search">search</button>
+<button class="material-symbols-outlined text-primary hover:scale-95 transition-transform" data-icon="account_circle">account_circle</button>
+<button class="bg-primary text-on-primary px-space-4 py-2 rounded-full font-label-md hover:opacity-90 transition-custom flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px]" data-icon="shopping_cart">shopping_cart</span>
+          Cart
+        </button>
+</div>
+</div>
+</header>
+<main class="max-w-[1280px] mx-auto pt-[100px] pb-space-9 px-gutter-desktop min-h-screen">
+<div class="flex flex-col md:flex-row gap-space-9">
+<!-- Filter Sidebar -->
+<aside class="w-full md:w-64 shrink-0">
+<div class="sticky top-[120px] space-y-space-6">
+<div>
+<h3 class="font-headline-h2 text-primary mb-space-4">Collections</h3>
+<ul class="space-y-space-2">
+<li>
+<button class="w-full text-left px-space-3 py-2 rounded-lg bg-secondary-container text-on-secondary-container font-label-md transition-custom">All Libraries</button>
+</li>
+<li>
+<button class="w-full text-left px-space-3 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low font-label-md transition-custom flex items-center justify-between">
+                  Strings <span class="text-label-sm opacity-50">12</span>
+</button>
+</li>
+<li>
+<button class="w-full text-left px-space-3 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low font-label-md transition-custom flex items-center justify-between">
+                  Wind <span class="text-label-sm opacity-50">8</span>
+</button>
+</li>
+<li>
+<button class="w-full text-left px-space-3 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low font-label-md transition-custom flex items-center justify-between">
+                  Percussion <span class="text-label-sm opacity-50">15</span>
+</button>
+</li>
+</ul>
+</div>
+<div class="pt-space-4 border-t border-ceramic">
+<h4 class="font-label-md text-on-surface-variant mb-space-3 uppercase tracking-widest text-[11px]">Format</h4>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-white whisper-shadow rounded-full text-label-sm text-primary">Kontakt Player</span>
+<span class="px-3 py-1 bg-white whisper-shadow rounded-full text-label-sm text-on-surface-variant">NKS Ready</span>
+</div>
+</div>
+</div>
+</aside>
+<!-- Library Grid -->
+<section class="flex-1">
+<header class="mb-space-6 flex justify-between items-end">
+<div>
+<h1 class="font-display-lg text-[40px] text-primary">Master Collections</h1>
+<p class="text-on-surface-variant font-body-md mt-2">Authentic Korean heritage sampled at 96kHz with surgical precision.</p>
+</div>
+<div class="flex gap-2">
+<button class="p-2 bg-white whisper-shadow rounded-lg text-primary"><span class="material-symbols-outlined">grid_view</span></button>
+<button class="p-2 text-on-surface-variant"><span class="material-symbols-outlined">view_list</span></button>
+</div>
+</header>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-space-6">
+<!-- Card 1 -->
+<div class="group bg-white rounded-xl whisper-shadow overflow-hidden transition-custom hover:-translate-y-1 hover:shadow-lg">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-custom" data-alt="A high-fidelity close-up photograph of a traditional Korean Gayageum string instrument, showing the intricate silk strings and hand-carved paulownia wood bridge. The lighting is soft and golden, evocative of a heritage artisan workshop, with a shallow depth of field. The overall aesthetic is clean, professional, and sophisticated, mirroring a premium digital craft store's visual identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBb9Ql5f6v9ZcvIrFEXq2AQBebVquyLefyQGQFGJPwCRs5J6ukWTqiH0LEf4I2ZW9JumKjmzhCJiNDCHjiHPlF_oCEUbaNdbgWaFDlQgxK1cS9GnxDhvmeX89NDb7I_aJOyYYSAAO58dfoSdiMH7Ttw8dO0YKaCHpvi9ziGjV3wjZzZM6975bm4N8WNty9N3nk8A0_PkziAhDoJY2tW6nR6-m8NhMrBheORVU5fGyCh0vOihK8gf2eesjIJze-LOiiNRj_XTBDaxgee">
+<div class="absolute top-4 left-4">
+<span class="bg-primary text-white text-[11px] px-2 py-1 rounded-sm font-bold uppercase tracking-widest">Featured</span>
+</div>
+<button class="absolute bottom-4 right-4 w-12 h-12 bg-white rounded-full flex items-center justify-center text-primary floating-shadow hover:scale-110 active:scale-95 transition-custom">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+</div>
+<div class="p-space-4">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-h2 text-primary">Gayageum Master</h3>
+<span class="font-label-md text-primary">$199</span>
+</div>
+<p class="text-on-surface-variant text-label-sm line-clamp-2 mb-space-4">Authentic 12-string zither recorded in a traditional Hanok. Includes expressive vibrato and flick articulations.</p>
+<div class="flex items-center gap-2">
+<span class="px-2 py-1 bg-secondary-container/30 text-on-secondary-container rounded text-[10px] font-bold uppercase">Strings</span>
+<span class="px-2 py-1 bg-surface-container text-on-surface-variant rounded text-[10px] font-bold uppercase">4.2 GB</span>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group bg-white rounded-xl whisper-shadow overflow-hidden transition-custom hover:-translate-y-1 hover:shadow-lg">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-custom" data-alt="A detailed studio shot of a Daegeum, a traditional Korean large bamboo flute, resting on a textured handmade paper surface. The lighting is crisp and modern, highlighting the grain of the bamboo and the delicate silk thread bindings. The composition is asymmetrical and minimalist, reflecting a high-end digital instrument library with a warm neutral and Starbucks green color palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQodqyuqNXckyaRXslnYfpgLiJ09OKMnfZ_QGyyUo3yYU5n1nf0GYvxOeru8RjNezEx2Dohjsyyf3KSiXvEv71MaX411fUxv9qrSsyBk73SZveByDGryDdFZKcAYX0gLTtHg1dkG_vjE4hChiGu5ZPY7RsnyKAfIqAAoFhv9nOkDwm3r0x242ewTBNFPiVjngeIJSKJwov8ca_qWNOWcNHmhxo8tF_twaeWk3PM1sVexXDH7vNKHqcfSq9TsTA6I_8Ujlc2kJW_HJD">
+<button class="absolute bottom-4 right-4 w-12 h-12 bg-white rounded-full flex items-center justify-center text-primary floating-shadow hover:scale-110 active:scale-95 transition-custom">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+</div>
+<div class="p-space-4">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-h2 text-primary">Daegeum Soul</h3>
+<span class="font-label-md text-primary">$149</span>
+</div>
+<p class="text-on-surface-variant text-label-sm line-clamp-2 mb-space-4">The hauntingly beautiful transverse bamboo flute. Features the unique 'Cheong' buzzing membrane textures.</p>
+<div class="flex items-center gap-2">
+<span class="px-2 py-1 bg-secondary-container/30 text-on-secondary-container rounded text-[10px] font-bold uppercase">Wind</span>
+<span class="px-2 py-1 bg-surface-container text-on-surface-variant rounded text-[10px] font-bold uppercase">2.8 GB</span>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group bg-white rounded-xl whisper-shadow overflow-hidden transition-custom hover:-translate-y-1 hover:shadow-lg">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-custom" data-alt="A cinematic capture of Korean traditional percussion instruments, specifically a Janggu drum with its leather skins and rope tensions. The scene is lit with a dramatic, soft side-light that emphasizes the texture of the drum's surface and the craftsmanship of the build. The background is a dark, warm-neutral studio setting, maintaining a sophisticated and artisanal mood consistent with premium VST plugins." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBt0hz30FSUxxzm4BL1tDGcbwxrf38Em4ZoROZZPVv9HlvDKmJ60Ac2UsHnjz1jlmsYNXR8M0SCcw_6FEgfJj8hxqo3jAvjR8xugx42wTksMTNN-CwFW2_H_lozI0jC6JkNzR-JHXcvDlMsS44T2Tcrg7g8cpfUZGBrp9lSyvOWPp-aCT6D6sNm5MFnsfpdUGT1jbFSkxfSQo42iooRqYxSaV5VfZ6zJIvmygGwEe3SVMXi6axqDhAvuBFqPirLdRcRF91123MZtFf3">
+<button class="absolute bottom-4 right-4 w-12 h-12 bg-white rounded-full flex items-center justify-center text-primary floating-shadow hover:scale-110 active:scale-95 transition-custom">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+</div>
+<div class="p-space-4">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-h2 text-primary">Ritual Percussion</h3>
+<span class="font-label-md text-primary">$129</span>
+</div>
+<p class="text-on-surface-variant text-label-sm line-clamp-2 mb-space-4">Deep, thunderous Janggu and Kkwaenggwari ensembles. Recorded in a multi-mic spatial array.</p>
+<div class="flex items-center gap-2">
+<span class="px-2 py-1 bg-secondary-container/30 text-on-secondary-container rounded text-[10px] font-bold uppercase">Percussion</span>
+<span class="px-2 py-1 bg-surface-container text-on-surface-variant rounded text-[10px] font-bold uppercase">5.1 GB</span>
+</div>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="group bg-white rounded-xl whisper-shadow overflow-hidden transition-custom hover:-translate-y-1 hover:shadow-lg">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-custom" data-alt="An elegant, minimalist close-up of a Haegeum, the Korean two-stringed fiddle, focusing on the round wooden soundbox and the bow hairs. The lighting is bright and high-key, creating a clean light-mode aesthetic against a warm neutral background. The visual style is modern and professional, focusing on the artisanal quality of the instrument to appeal to high-end music producers." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_H4uWLvPOP3RB1JTB90eqqlRKDhE2yUEriEL8pfPEspP0c0d4sTr7blZifDw5I7UGFWnWi-VgwBoZKpTzVSm2hzrw0qyzrVKkemMuuLDEjWtC66-etbq74vNINBaJ95oAw2yIiOqgU5QEDy4olV7TW1jf8OmdXQ9TVth1aoNNCy_lW0G5sBMo5TOid6zkLn-hWqkGnMh-RSWtsTHhY324tSmwXEJRyNLUcjAPYb1L_JH14ufzOz2SnA62wADrA-YLTv_Gn9VT3p6d">
+<button class="absolute bottom-4 right-4 w-12 h-12 bg-white rounded-full flex items-center justify-center text-primary floating-shadow hover:scale-110 active:scale-95 transition-custom">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+</div>
+<div class="p-space-4">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-h2 text-primary">Haegeum Echoes</h3>
+<span class="font-label-md text-primary">$179</span>
+</div>
+<p class="text-on-surface-variant text-label-sm line-clamp-2 mb-space-4">The expressive 2-string fiddle. Includes polyphonic legato and unique scratch-tone articulations.</p>
+<div class="flex items-center gap-2">
+<span class="px-2 py-1 bg-secondary-container/30 text-on-secondary-container rounded text-[10px] font-bold uppercase">Strings</span>
+<span class="px-2 py-1 bg-surface-container text-on-surface-variant rounded text-[10px] font-bold uppercase">3.5 GB</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Floating CTA -->
+<button class="fixed bottom-space-6 right-space-6 w-[60px] h-[60px] bg-white text-primary rounded-full floating-shadow flex items-center justify-center hover:scale-105 active:scale-95 transition-custom z-50 group">
+<span class="material-symbols-outlined text-[32px] group-hover:text-primary transition-colors" data-icon="headphones">headphones</span>
+<span class="absolute -top-1 -right-1 bg-primary text-white text-[10px] font-bold w-5 h-5 rounded-full flex items-center justify-center">2</span>
+</button>
+<!-- Footer -->
+<footer class="w-full py-space-9 px-gutter-desktop flex flex-col items-center gap-space-6 bg-uplift dark:bg-uplift">
+<div class="flex flex-col items-center gap-4">
+<div class="flex items-center gap-space-2">
+<svg fill="none" height="24" viewBox="0 0 32 32" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M16 4C9.37 4 4 9.37 4 16C4 22.63 9.37 28 16 28C22.63 28 28 22.63 28 16" stroke="#cba258" stroke-linecap="round" stroke-width="2"></path>
+<path d="M12 12C12 12 14 8 16 8C18 8 20 12 20 12" stroke="#cba258" stroke-linecap="round" stroke-width="2"></path>
+</svg>
+<span class="font-display-lg text-gold-ceremony text-2xl tracking-tight">Gugak Artisanal</span>
+</div>
+<p class="text-gold-wash opacity-60 font-body-md max-w-md text-center">Preserving the timeless sound of Korean heritage through world-class digital sampling.</p>
+</div>
+<nav class="flex flex-wrap justify-center gap-space-4">
+<a class="text-gold-wash opacity-80 hover:text-gold-ceremony transition-colors font-label-sm" href="#">Privacy Policy</a>
+<a class="text-gold-wash opacity-80 hover:text-gold-ceremony transition-colors font-label-sm" href="#">Terms of Service</a>
+<a class="text-gold-wash opacity-80 hover:text-gold-ceremony transition-colors font-label-sm" href="#">Affiliate Program</a>
+<a class="text-gold-wash opacity-80 hover:text-gold-ceremony transition-colors font-label-sm" href="#">Contact Us</a>
+</nav>
+<span class="text-gold-wash opacity-40 font-label-sm">© 2024 Gugak Artisanal. Crafted with heritage.</span>
+</footer>
+<script>
+    // Micro-interactions and subtle player logic
+    const playButtons = document.querySelectorAll('.group button');
+    playButtons.forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const icon = btn.querySelector('.material-symbols-outlined');
+        if (icon.innerText === 'play_arrow') {
+          // Pause all others
+          playButtons.forEach(b => b.querySelector('.material-symbols-outlined').innerText = 'play_arrow');
+          icon.innerText = 'pause';
+        } else {
+          icon.innerText = 'play_arrow';
+        }
+      });
+    });
+
+    // Sticky Nav Shadow on scroll
+    window.addEventListener('scroll', () => {
+      const header = document.querySelector('header');
+      if (window.scrollY > 20) {
+        header.classList.add('shadow-md');
+      } else {
+        header.classList.remove('shadow-md');
+      }
+    });
+  </script>
+</body></html>

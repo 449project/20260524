@@ -1,0 +1,292 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Bundles | Gugak Artisanal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&amp;family=Noto+Serif:wght@500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-on-surface": "#f3f1ec",
+                        "surface-container": "#f0eee9",
+                        "gold-wash": "#faf6ee",
+                        "on-secondary-container": "#1b704e",
+                        "primary-fixed-dim": "#7cd9a5",
+                        "on-primary-fixed-variant": "#005232",
+                        "secondary-container": "#a0f1c5",
+                        "white": "#ffffff",
+                        "on-tertiary-fixed": "#04201a",
+                        "background": "#fbf9f4",
+                        "on-tertiary-container": "#ccebe0",
+                        "on-primary-fixed": "#002112",
+                        "surface-bright": "#fbf9f4",
+                        "on-surface": "#1b1c19",
+                        "inverse-primary": "#7cd9a5",
+                        "primary-container": "#00754a",
+                        "surface-dim": "#dcdad5",
+                        "inverse-surface": "#30312e",
+                        "secondary": "#146b4a",
+                        "surface-container-low": "#f5f3ee",
+                        "on-background": "#1b1c19",
+                        "on-tertiary-fixed-variant": "#314c44",
+                        "on-error": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "tertiary-container": "#4f6b63",
+                        "outline": "#6e7a71",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed": "#97f6c0",
+                        "text-secondary": "rgba(0,0,0,0.58)",
+                        "on-error-container": "#93000a",
+                        "text-primary": "rgba(0,0,0,0.87)",
+                        "tertiary-fixed": "#cbe9df",
+                        "uplift": "#2b5148",
+                        "on-surface-variant": "#3f4942",
+                        "primary": "#005a38",
+                        "outline-variant": "#bec9bf",
+                        "tertiary": "#38534b",
+                        "surface-tint": "#006c44",
+                        "on-primary-container": "#99f8c2",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed": "#002113",
+                        "gold-ceremony": "#cba258",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed": "#a2f3c8",
+                        "secondary-fixed-dim": "#87d7ad",
+                        "error": "#ba1a1a",
+                        "surface": "#fbf9f4",
+                        "surface-container-high": "#eae8e3",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed-variant": "#005235",
+                        "ceramic": "#edebe9",
+                        "tertiary-fixed-dim": "#afcdc3",
+                        "surface-variant": "#e4e2dd",
+                        "surface-container-highest": "#e4e2dd"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "4px",
+                        "gutter-desktop": "40px",
+                        "gutter-mobile": "16px",
+                        "space-2": "8px",
+                        "gutter-tablet": "24px",
+                        "space-6": "40px",
+                        "space-9": "64px",
+                        "space-3": "16px",
+                        "space-1": "4px",
+                        "space-4": "24px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["manrope"],
+                        "display-lg": ["notoSerif"],
+                        "headline-lg-mobile": ["notoSerif"],
+                        "label-md": ["manrope"],
+                        "headline-h2": ["notoSerif"],
+                        "label-sm": ["manrope"],
+                        "headline-h1": ["notoSerif"],
+                        "body-md": ["manrope"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["19px", {"lineHeight": "1.75", "fontWeight": "400"}],
+                        "display-lg": ["50px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "label-md": ["14px", {"lineHeight": "1.5", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "headline-h2": ["24px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                        "label-sm": ["13px", {"lineHeight": "1.5", "fontWeight": "500"}],
+                        "headline-h1": ["36px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .card-shadow {
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05), 0 1px 3px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-shadow:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -2px rgba(0,0,0,0.05);
+        }
+        details > summary::-webkit-details-marker {
+            display: none;
+        }
+    </style>
+</head>
+<body class="bg-background font-body-md text-on-surface antialiased">
+<header class="sticky top-0 z-50 bg-background w-full">
+<nav class="max-w-[1280px] mx-auto flex justify-between items-center px-gutter-desktop py-space-4">
+<div class="flex items-center gap-space-4">
+<span class="font-display-lg text-display-lg text-primary tracking-tight">Gugak Artisanal</span>
+</div>
+<div class="hidden md:flex items-center gap-space-6">
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200 font-label-md text-label-md" href="#">Libraries</a>
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-label-md text-label-md" href="#">Bundles</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200 font-label-md text-label-md" href="#">Free Samples</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200 font-label-md text-label-md" href="#">Support</a>
+</div>
+<div class="flex items-center gap-space-4">
+<button class="flex items-center justify-center p-2 text-primary hover:bg-surface-container transition-colors rounded-full">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<button class="flex items-center justify-center p-2 text-primary hover:bg-surface-container transition-colors rounded-full">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+</button>
+<button class="h-[50px] px-space-6 bg-primary text-white rounded-full font-label-md text-label-md flex items-center gap-2 active:scale-95 transition-transform">
+                    Cart
+                </button>
+</div>
+</nav>
+</header>
+<main>
+<section class="py-space-9 px-gutter-desktop max-w-[1280px] mx-auto">
+<div class="mb-space-9 text-center">
+<h1 class="font-headline-h1 text-headline-h1 text-primary mb-space-2">Artisanal Collections</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Curated bundles of high-fidelity Korean instruments, crafted for modern composition. Save up to 40% on heritage sounds.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-6">
+<div class="bg-white rounded-xl card-shadow overflow-hidden flex flex-col group border border-ceramic">
+<div class="h-64 bg-surface-container relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A high-fidelity studio photograph of traditional Korean wind instruments, specifically Piri and Daegeum, resting on a textured cream silk fabric. The lighting is soft and golden, highlighting the organic wood grains and intricate silk bindings. The background is a clean, minimalist off-white studio space, evoking a premium artisanal quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCdG67LS1VSGKzZokXNXWMEeW2i4Z7pdmZtj0FkL54pv8YLAK0hlwhLkyaP_8U5JAWFdj6CSQ60sZv8uKgxd36QqQmnI1r3-r7m_aqg9wcs-3RX9RNS4NVmwiioXTjSNO4dbbTcWB90mkB7ShmB9IsgnRqiWDpYuawm-DPNpO4sB3PDYNde2Mro5u5SkxIb0FxblaLq7J1Zn_CfmA5Z5mW6kiY-ehyuA58ODJUnE2itEhLhcFvHaQb7nxn8heO0kG8Hfq-DknJCaNX">
+<div class="absolute top-4 right-4 bg-secondary text-white px-3 py-1 rounded-full font-label-sm text-label-sm">
+                            Save 35%
+                        </div>
+</div>
+<div class="p-space-4 flex-grow flex flex-col">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest mb-1">Collections</span>
+<h3 class="font-headline-h2 text-headline-h2 mb-space-2">Wind Essence</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-4 flex-grow">A deep-sampled collection of Piri, Daegeum, and Sogeum. Breathe organic life into your scores.</p>
+<div class="flex items-center justify-between mt-auto pt-space-4 border-t border-surface-container">
+<div class="flex flex-col">
+<span class="text-on-surface-variant line-through font-label-sm text-label-sm">$299</span>
+<span class="text-primary font-bold font-headline-h2 text-headline-h2">$189</span>
+</div>
+<button class="h-[50px] px-space-4 border-2 border-primary text-primary rounded-full font-label-md text-label-md hover:bg-primary hover:text-white transition-all active:scale-95">
+                                Add Bundle
+                            </button>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-xl card-shadow overflow-hidden flex flex-col group border border-ceramic">
+<div class="h-64 bg-surface-container relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A close-up artistic shot of Korean Janggu and Buk drums, featuring the tensioned leather heads and wooden shells. The scene is set in a modern minimalist interior with soft shadows and neutral warm tones. High-contrast side lighting emphasizes the texture of the animal skin and the deep resonance of the instruments, creating a sophisticated professional mood." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDllkwegsJQZPQtcSS1ldmdceRq_B3hpd4LBFrNZLYCW2QGV3fAC6JKZYfvZTksOIZKSPyBy8niqzNAfL2l--ebQDsBg2dNr1XvlcniMnowaxHAOtSP8zhsJkBQgsji0Jh5k7l1bKH0k4MSMRBw913ottK6dG0ELa2fUEypuOQgqAfi43FEi7PUmMNQio4oOz_tROaEsn9MNNsMfe5PFsQnOQ0Vyfi08hBxY3BzrnwGgJTJNucC-3k-mSNAD1ZzNQ5-BBcd2HWBk7D">
+<div class="absolute top-4 right-4 bg-secondary text-white px-3 py-1 rounded-full font-label-sm text-label-sm">
+                            Save 40%
+                        </div>
+</div>
+<div class="p-space-4 flex-grow flex flex-col">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest mb-1">Collections</span>
+<h3 class="font-headline-h2 text-headline-h2 mb-space-2">Percussion Power</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-4 flex-grow">From thunderous Buk to delicate Kkwaenggwari. The complete rhythmic pulse of the peninsula.</p>
+<div class="flex items-center justify-between mt-auto pt-space-4 border-t border-surface-container">
+<div class="flex flex-col">
+<span class="text-on-surface-variant line-through font-label-sm text-label-sm">$199</span>
+<span class="text-primary font-bold font-headline-h2 text-headline-h2">$119</span>
+</div>
+<button class="h-[50px] px-space-4 border-2 border-primary text-primary rounded-full font-label-md text-label-md hover:bg-primary hover:text-white transition-all active:scale-95">
+                                Add Bundle
+                            </button>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-xl card-shadow overflow-hidden flex flex-col group border border-ceramic">
+<div class="h-64 bg-surface-container relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Elegant strings of a Gayageum stretching across carved wooden bridges, captured with a shallow depth of field. The background is a soft-focus Korean Hanok interior with warm natural lighting filtering through paper windows. The aesthetic is clean, premium, and deeply rooted in tradition, with a color palette of warm browns and soft cream whites." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTGA3STtaKYpkswjE5jrREyYpjpP7cEGkQxXSHrDxk9n_efatjwuTb1fLPFZ5mLdMqeJLgrtBm2I3iskZ3bmaUUBhtq7xh3Gb6Hcf9RoP8SFZ6B-D2GRM5DiRAgVGfx--9Rju23sa4YWibOg1-aQnpatWtInSzdOGX8ZKot4dHMFis2-UfwKN5VVPb9ozi2CpEUkXx26AOGLJBhC1YXvFnSHTYVVbNn94z_HG_CESFXcsWBvsge1VhHrJ6cfoBlyNZv6poD_NJTMYt">
+<div class="absolute top-4 right-4 bg-secondary text-white px-3 py-1 rounded-full font-label-sm text-label-sm">
+                            Save 30%
+                        </div>
+</div>
+<div class="p-space-4 flex-grow flex flex-col">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest mb-1">Collections</span>
+<h3 class="font-headline-h2 text-headline-h2 mb-space-2">The Silk Road</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-4 flex-grow">Haunting Gayageum, Haegeum, and Geomungo. Expressive silk-stringed instruments for emotional storytelling.</p>
+<div class="flex items-center justify-between mt-auto pt-space-4 border-t border-surface-container">
+<div class="flex flex-col">
+<span class="text-on-surface-variant line-through font-label-sm text-label-sm">$349</span>
+<span class="text-primary font-bold font-headline-h2 text-headline-h2">$239</span>
+</div>
+<button class="h-[50px] px-space-4 border-2 border-primary text-primary rounded-full font-label-md text-label-md hover:bg-primary hover:text-white transition-all active:scale-95">
+                                Add Bundle
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="bg-surface-container-low py-space-9 px-gutter-desktop">
+<div class="max-w-[800px] mx-auto">
+<h2 class="font-display-lg text-display-lg text-primary text-center mb-space-6">Why Buy Bundles?</h2>
+<div class="space-y-space-4">
+<details class="group bg-white rounded-lg border border-ceramic overflow-hidden">
+<summary class="flex justify-between items-center p-space-4 cursor-pointer hover:bg-gold-wash transition-colors">
+<span class="font-label-md text-label-md text-on-surface">Curated Cohesion</span>
+<span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<div class="p-space-4 border-t border-ceramic bg-white text-on-surface-variant">
+<p class="font-body-md text-body-md">Our bundles are meticulously curated to ensure that every instrument complements the others. Whether you're scoring a historical drama or a modern ambient track, these collections provide a complete sonic palette that works together out of the box.</p>
+</div>
+</details>
+<details class="group bg-white rounded-lg border border-ceramic overflow-hidden">
+<summary class="flex justify-between items-center p-space-4 cursor-pointer hover:bg-gold-wash transition-colors">
+<span class="font-label-md text-label-md text-on-surface">Artisanal Value</span>
+<span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<div class="p-space-4 border-t border-ceramic bg-white text-on-surface-variant">
+<p class="font-body-md text-body-md">Buying in bundles offers significant savings over individual instrument purchases. We believe in making high-quality heritage sounds accessible to composers at every level without compromising on our rigorous sampling standards.</p>
+</div>
+</details>
+<details class="group bg-white rounded-lg border border-ceramic overflow-hidden" open="">
+<summary class="flex justify-between items-center p-space-4 cursor-pointer hover:bg-gold-wash transition-colors">
+<span class="font-label-md text-label-md text-on-surface">Lifetime Heritage Updates</span>
+<span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<div class="p-space-4 border-t border-ceramic bg-white text-on-surface-variant">
+<p class="font-body-md text-body-md">When you purchase a bundle, you gain lifetime access to all future updates for the instruments within that collection. As we refine our scripts and add new articulations, your library grows along with our craft.</p>
+</div>
+</details>
+</div>
+</div>
+</section>
+</main>
+<footer class="w-full py-space-9 px-gutter-desktop flex flex-col items-center gap-space-6 bg-uplift text-gold-wash">
+<div class="flex flex-col items-center gap-space-2 text-center">
+<span class="font-display-lg text-display-lg text-gold-ceremony">Gugak Artisanal</span>
+<p class="font-body-md text-body-md opacity-80 max-w-sm">Preserving the soul of Korean heritage through digital precision.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-space-6 my-space-4">
+<a class="font-label-sm text-label-sm hover:text-gold-ceremony transition-colors opacity-80" href="#">Privacy Policy</a>
+<a class="font-label-sm text-label-sm hover:text-gold-ceremony transition-colors opacity-80" href="#">Terms of Service</a>
+<a class="font-label-sm text-label-sm hover:text-gold-ceremony transition-colors opacity-80" href="#">Affiliate Program</a>
+<a class="font-label-sm text-label-sm hover:text-gold-ceremony transition-colors opacity-80" href="#">Contact Us</a>
+</div>
+<div class="text-center">
+<p class="font-label-sm text-label-sm opacity-60">© 2024 Gugak Artisanal. Crafted with heritage.</p>
+</div>
+</footer>
+<button class="fixed bottom-space-6 right-space-6 w-[60px] h-[60px] bg-white rounded-full flex items-center justify-center card-shadow z-50 hover:scale-105 active:scale-95 transition-all text-primary border border-ceramic" title="Listen to Preview">
+<span class="material-symbols-outlined" data-icon="play_arrow" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+<script>
+        document.querySelectorAll('details').forEach((detail) => {
+            detail.addEventListener('toggle', () => {
+                if (detail.open) {
+                    document.querySelectorAll('details').forEach((other) => {
+                        if (other !== detail) other.removeAttribute('open');
+                    });
+                }
+            });
+        });
+    </script>
+</body></html>
